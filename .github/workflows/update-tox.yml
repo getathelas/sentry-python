@@ -9,7 +9,7 @@ on:
 jobs:
   update-tox:
     name: Update test matrix
-    runs-on: ubuntu-latest
+    runs-on: athelas-rops-4c8g
     timeout-minutes: 10
 
     permissions:
