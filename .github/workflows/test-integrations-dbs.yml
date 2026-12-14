@@ -37,7 +37,7 @@ jobs:
         # new versions of hosted runners on Github Actions
         # ubuntu-20.04 is the last version that supported python3.6
         # see https://github.com/actions/setup-python/issues/544#issuecomment-1332535877
-        os: [ubuntu-22.04]
+        os: [athelas-rops-4c8g]
     services:
       postgres:
         image: postgres
@@ -121,7 +121,7 @@ jobs:
     needs: test-dbs
     # Always run this, even if a dependent job failed
     if: always()
-    runs-on: ubuntu-22.04
+    runs-on: athelas-rops-4c8g
     steps:
       - name: Check for failures
         if: needs.test-dbs.result != 'success'

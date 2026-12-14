@@ -17,7 +17,7 @@ permissions:
 
 jobs:
   release-comment-issues:
-    runs-on: ubuntu-20.04
+    runs-on: athelas-rops-4c8g
     name: Notify issues
     steps:
       - name: Get version

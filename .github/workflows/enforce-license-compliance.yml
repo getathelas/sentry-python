@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   enforce-license-compliance:
-    runs-on: ubuntu-latest
+    runs-on: athelas-rops-4c8g
     steps:
       - name: 'Enforce License Compliance'
         uses: getsentry/action-enforce-license-compliance@main
